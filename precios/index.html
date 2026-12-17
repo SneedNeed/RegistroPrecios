@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Precios de la tienda</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="card">
+        <section id="askView">
+            <div class="progress-block">
+                <p class="progress-text" id="progressText"></p>
+                <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+            </div>
+
+            <div class="product" id="productBlock">
+                <p class="prompt">Escriba el precio de:</p>
+                <h1 id="productName"></h1>
+                <p class="options" id="productOptions"></p>
+            </div>
+
+            <label class="price-field">
+                <span class="currency">$</span>
+                <input id="priceInput" type="text" inputmode="numeric" autocomplete="off" placeholder="0" aria-label="Precio del producto">
+            </label>
+
+            <div class="buttons">
+                <button id="prevButton" class="secondary" type="button">&larr; Anterior</button>
+                <button id="nextButton" class="primary" type="button">Siguiente &rarr;</button>
+            </div>
+
+            <p class="hint">Escriba el precio y presione <strong>Enter</strong> para pasar al siguiente. Si no lo sabe, déjelo vacío y siga.</p>
+        </section>
+
+        <section id="finishView" hidden>
+            <h1 class="finish-title">¡Muchas gracias!</h1>
+            <p class="finish-text" id="finishText"></p>
+            <div class="buttons stacked">
+                <button id="finishShareButton" class="primary" type="button">Enviar los precios por WhatsApp</button>
+                <button id="reviewButton" class="secondary" type="button" hidden>Revisar los que faltan</button>
+                <button id="backButton" class="secondary" type="button">&larr; Volver al último producto</button>
+            </div>
+        </section>
+    </main>
+
+    <aside class="share">
+        <button id="shareToggle" class="link-button" type="button">Enviar los precios</button>
+        <div id="sharePanel" hidden>
+            <p class="share-text">Cuando quiera, envíe los precios que ya escribió:</p>
+            <div class="buttons stacked">
+                <button id="shareButton" class="secondary" type="button" hidden>Compartir (WhatsApp)</button>
+                <button id="copyButton" class="secondary" type="button">Copiar los precios</button>
+                <button id="downloadButton" class="secondary" type="button">Descargar archivo</button>
+            </div>
+            <p class="share-status" id="shareStatus" role="status"></p>
+        </div>
+    </aside>
+
+    <script src="products.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

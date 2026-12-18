@@ -11,6 +11,7 @@ const elements = {
     prevButton: document.getElementById("prevButton"),
     nextButton: document.getElementById("nextButton"),
     progressText: document.getElementById("progressText"),
+    positionText: document.getElementById("positionText"),
     progressBar: document.getElementById("progressBar"),
     finishText: document.getElementById("finishText"),
     reviewButton: document.getElementById("reviewButton"),
@@ -103,6 +104,7 @@ const updateProgress = () => {
     const total = products.filter((product) => product.needsPrice).length;
     const done = total - countPending();
     elements.progressText.textContent = `Van ${done} de ${total} precios`;
+    elements.positionText.textContent = `Producto ${index + 1} de ${products.length}`;
     elements.progressBar.style.width = total ? `${(done / total) * 100}%` : "0";
 };
 

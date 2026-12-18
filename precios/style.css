@@ -39,8 +39,15 @@ body {
 
 .progress-block { margin-bottom: 32px; }
 
+.progress-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
 .progress-text {
-    margin: 0 0 8px;
+    margin: 0;
     font-size: 15px;
     color: var(--muted);
 }
